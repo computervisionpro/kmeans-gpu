@@ -11,6 +11,14 @@ Main code is written in the file `kmeans_parallel_red.ipynb`, which contains imp
 4. **`update_centroids`**: Divides accumulated coordinate sums by cluster counts to compute updated centroids.
 
 
+
+## Requirements
+
+* Python 3.10+
+* NVIDIA GPU with CUDA Toolkit
+* `numpy`, `pandas`, `numba`
+
+
 ### For Nvidia Nsight analysis
 
 - Install using following `!pip install -q jupyterlab-nvidia-nsight nvtx`
