@@ -16,7 +16,7 @@ Main code is written in the file `kmeans_parallel_red.ipynb`
 
 Following is snapshot of the Nsight output
 
-<img src="https://github.com/computervisionpro/kmeans-gpu/blob/main/output/kmeans-output.png" alt="kmeans" width="600" height="450">
+<img src="https://github.com/computervisionpro/kmeans-gpu/blob/main/output/kmeans-output.png" alt="kmeans" width="1000" height="600">
 
 
 P.S:- This code is a part from the [group project](https://github.com/aniliter-cloud/kmeans-gpu-grp-project) which I worked on in IIT Jodhpur.
