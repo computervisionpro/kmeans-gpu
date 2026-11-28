@@ -1,7 +1,7 @@
 # K-Means GPU analysis
 
 
-Main code is written in the file `kmeans_parallel_red.ipynb`
+Main code is written in the file `kmeans_parallel_red.ipynb`, which contains implementation of K-Means clustering which uses CUDA kernels for identifying clusters. A dummy csv file was used as a dataset, which was created using numpy
 
 
 
