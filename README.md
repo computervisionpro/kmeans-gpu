@@ -14,7 +14,7 @@ Main code is written in the file `kmeans_parallel_red.ipynb`, which contains imp
 - A file will be generated, open the file using Nsight Systems software
 
 
-Following is snapshot of the Nsight output
+Following is snapshot of the Nsight output, which shows how much time each function consumed.
 
 <img src="https://github.com/computervisionpro/kmeans-gpu/blob/main/output/kmeans-output.png" alt="kmeans" width="1000" height="600">
 
