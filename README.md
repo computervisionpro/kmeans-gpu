@@ -13,4 +13,4 @@ Main code is written in the file `kmeans_parallel_red.ipynb`
 - A file will be generated, open the file using Nsight Systems software
 
 
-P.S:- This code is from the group project which I worked on in IIT Jodhpur. [Link](https://github.com/aniliter-cloud/kmeans-gpu-grp-project)
+P.S:- This code is a part from the [group project](https://github.com/aniliter-cloud/kmeans-gpu-grp-project) which I worked on in IIT Jodhpur.
