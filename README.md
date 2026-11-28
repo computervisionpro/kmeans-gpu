@@ -1,8 +1,14 @@
 # K-Means GPU analysis
 
 
-Main code is written in the file `kmeans_parallel_red.ipynb`, which contains implementation of K-Means clustering which uses CUDA kernels for identifying clusters. A dummy csv file was used as a dataset, which was created using numpy
+Main code is written in the file `kmeans_parallel_red.ipynb`, which contains implementation of K-Means clustering which uses CUDA kernels for identifying clusters. A dummy csv file was used as a dataset, which was created using Numpy library.
 
+### CUDA Kernel Architecture
+
+1. **`calculate_clusters`**: Caches all cluster centroids into fast on-chip shared memory (`shared_centroids`), so threads can compute Inertia and assign points without repeated global memory reads.
+2. **`cal_centroid_sums`**: Maps each `(cluster, feature_dimension)` pair to a thread block and performs a shared-memory reduction.
+3. **`cal_cluster_count`**: Counts points per cluster in parallel using shared-memory tree reduction.
+4. **`update_centroids`**: Divides accumulated coordinate sums by cluster counts to compute updated centroids.
 
 
 ### For Nvidia Nsight analysis
